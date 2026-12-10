@@ -1,0 +1,19 @@
+{
+  "window_days": 7,
+  "window_start_utc": "2026-12-03T10:39:00+00:00",
+  "window_end_utc": "2026-12-10T10:39:00+00:00",
+  "candles_per_asset": {
+    "ETH": 672,
+    "SOL": 672
+  },
+  "decisions": 1344,
+  "trades": 4,
+  "rejected_decisions": 0,
+  "final_btc": 1.028314,
+  "worst_drawdown_pct": 3.67,
+  "score_btc": 0.990576,
+  "open_positions": {},
+  "cash_btc": 1.028314,
+  "data_source": "Coinbase Exchange public API, ETH-BTC + SOL-BTC, 15m",
+  "note": "RAY-BTC not listed on Coinbase, so RAY is not in this backtest. Binance blocked (HTTP 451). Score is on real price data but on a different 7-day window than the bounty practice window, so it is NOT comparable to other entrants' published practice-window scores."
+}
